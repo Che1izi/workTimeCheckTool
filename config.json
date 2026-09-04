@@ -1,0 +1,9 @@
+{
+  "sheet_index": 2,
+  "columns": {
+    "name": "入力者",
+    "date": "日付",
+    "hours": "工数"
+  },
+  "required_hours": 8
+}
